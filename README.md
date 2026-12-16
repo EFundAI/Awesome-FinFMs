@@ -336,6 +336,7 @@
 - [ESG Accountability Made Easy: DocQA at Your Service](https://doi.org/10.1609/aaai.v38i21.30574) (AAAI'24, IAAI)
 - [Towards Robust ESG Analysis Against Greenwashing Risks: Aspect-Action Analysis](https://aclanthology.org/2025.acl-long.723/) (ACL'25)
 - [ESGenius: Benchmarking LLMs on ESG and Sustainability Knowledge](https://aclanthology.org/2025.emnlp-main.739/) (EMNLP'25)
+- [MMESGBench: Pioneering Multimodal Understanding and Complex Reasoning Benchmark for ESG Tasks](https://doi.org/10.1145/3746027.3758225) (ACM MM'25)
 - [ESG-Bench: Long-Context ESG Reports for Hallucination Mitigation](https://doi.org/10.1609/aaai.v40i46.41281) (AAAI'26)
 - [Learning the ESG Geometry with Domain-Aware Language Models](https://openreview.net/forum?id=CydNEMsNM6) (ICML'26)
 - [ESG-Kor: Korean Dataset for ESG Information Extraction](https://aclanthology.org/2024.findings-emnlp.387/) (EMNLP'24 Findings)
