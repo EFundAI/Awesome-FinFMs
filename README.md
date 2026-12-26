@@ -146,6 +146,7 @@
 - [Are LLMs Reliable Reviewers? Error Detection in Financial Documents](https://aclanthology.org/2026.findings-acl.1481/) (ACL'26 Findings)
 - [What Factors Affect LLMs and RLLMs in Financial QA?](https://aclanthology.org/2026.findings-acl.752/) (ACL'26 Findings)
 - [Position: Evaluating LLMs in Finance Requires Explicit Bias Consideration](https://openreview.net/forum?id=EDsAEXBFBk) (ICML'26, position)
+- [FinAudit-Benchmark, Deterministic SEC EDGAR Benchmark for Silent Failure Rate and Selective Abstention](https://doi.org/10.5281/zenodo.25619827) (Zenodo'26) [[Paper](https://finaudit.roberttolan.com/paper/finaudit.pdf)] [[Code](https://github.com/robertmtolan/FinAudit-Benchmark)] [[Dataset](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)]
 
 ### 2️⃣ Financial Time-Series & Event Foundation Models
 
