@@ -96,6 +96,7 @@
 - [Fin-RATE: Real-world Financial Analytics and Tracking Evaluation on SEC Filings](https://doi.org/10.1145/3770855.3817528) (KDD'26)
 - [EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements](https://openreview.net/forum?id=Dxns0cj15A) (ICLR'26) · Japanese
 - [BizFinBench.v2: Reliable LLMs in Finance via Real-User Data, Bilingual Evaluation](https://openreview.net/forum?id=8cQGYH64R2) (ICML'26)
+- - [FinAudit-Benchmark: Deterministic Financial AI Evaluation on Pinned Regulatory Filings](https://doi.org/10.5281/zenodo.25619827) (Zenodo'26, [GitHub](https://github.com/robertmtolan/FinAudit-Benchmark), [HF](https://huggingface.co/datasets/robertmtolan/FinAudit-Benchmark)) · Silent Failure Rate & selective abstention
 
 *Multimodal:*
 - [FinMME: Benchmark Dataset for Financial Multi-Modal Reasoning Evaluation](https://aclanthology.org/2025.acl-long.1426/) (ACL'25)
